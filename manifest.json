@@ -1,0 +1,10 @@
+﻿{
+  "plugin_id": "chronicle.plugin.internetarchive",
+  "name": "Internet Archive",
+  "version": "1.0.0",
+  "author": "thegoddamnbeckster",
+  "description": "Chronicle metadata plugin for Internet Archive.",
+  "entry_type": "Chronicle.Plugin.InternetArchive.InternetArchivePlugin",
+  "min_chronicle_version": "0.6.0",
+  "supported_media_types": ["movie", "tv", "music", "book"]
+}
